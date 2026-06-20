@@ -20,7 +20,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/ibrahimcetin/libgit2.git", exact: "1.9.2")
+        .package(url: "https://github.com/aitingtingya/libgit2.git", revision: "85cafc5962c8390456677dd34a9608f88662df4f")
     ],
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
